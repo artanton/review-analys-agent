@@ -1,0 +1,6 @@
+{
+  "name": "Customer Intelligence Agent",
+  "description": "AI-powered tool for analyzing customer reviews, predicting loyalty, and segmenting growth areas using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
